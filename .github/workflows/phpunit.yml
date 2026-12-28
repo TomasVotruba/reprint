@@ -2,8 +2,7 @@ name: PHPUnit
 
 on:
   push:
-    branches: [trunk]
-  pull_request:
+    branches: ["**"]
 
 # A newer push to a pull request cancels its older run. Other events get a
 # group of their own, so no trunk run is cancelled or left pending.
